@@ -1,0 +1,1 @@
+El archivo gesture_recognizer.task se descarga durante la instalación mediante instalar.bat (Windows), instalar.sh (Linux/macOS) o python download_model.py.

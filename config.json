@@ -1,0 +1,112 @@
+{
+  "contexto_por_defecto": "escritorio",
+  "contextos": {
+    "youtube":   { "titulo_contiene": "YouTube" },
+    "navegador": { "titulo_contiene": ["Brave", "Google Chrome", "Microsoft Edge"] }
+  },
+
+  "acciones": {
+    "abrir_calculadora": { "tipo": "app", "app": "calculadora" },
+    "abrir_bloc_notas":  { "tipo": "app", "app": "bloc_notas" },
+    "abrir_capturas":    { "tipo": "carpeta", "ruta": "captures" },
+    "tomar_foto":        { "tipo": "interno" },
+    "cancelar_foto":     { "tipo": "interno" },
+
+    "yt_pausa":            { "tipo": "navegador", "cmd": "pause_toggle", "teclas": ["k"] },
+    "yt_siguiente":        { "tipo": "navegador", "cmd": "next",         "teclas": ["shift", "n"] },
+    "yt_velocidad_mas":    { "tipo": "navegador", "cmd": "speed_up",     "teclas": ["shift", "."], "repetir": 1.2 },
+    "yt_velocidad_menos":  { "tipo": "navegador", "cmd": "speed_down",   "teclas": ["shift", ","], "repetir": 1.2 },
+    "yt_velocidad_normal": { "tipo": "navegador", "cmd": "speed_reset" },
+    "yt_adelantar_10s":    { "tipo": "navegador", "cmd": "seek_fwd",     "teclas": ["l"], "repetir": 1.0 },
+    "yt_retroceder_10s":   { "tipo": "navegador", "cmd": "seek_back",    "teclas": ["j"], "repetir": 1.0 },
+    "yt_pantalla_completa":{ "tipo": "navegador", "cmd": "fullscreen",   "teclas": ["f"] },
+    "yt_silenciar":        { "tipo": "navegador", "cmd": "mute",         "teclas": ["m"] },
+
+    "pestana_siguiente":   { "tipo": "navegador", "cmd": "next_tab" },
+    "pestana_anterior":    { "tipo": "navegador", "cmd": "prev_tab" },
+    "navegador_atras":     { "tipo": "navegador", "cmd": "back" },
+    "navegador_adelante":  { "tipo": "navegador", "cmd": "forward" },
+    "cerrar_pestana":      { "tipo": "navegador", "cmd": "close_tab", "confirmar": true },
+
+    "scroll_arriba":       { "tipo": "scroll", "cantidad": 350,  "repetir": 0.25 },
+    "scroll_abajo":        { "tipo": "scroll", "cantidad": -350, "repetir": 0.25 },
+
+    "vol_mas":             { "tipo": "tecla", "teclas": ["volumeup"],   "repetir": 0.4 },
+    "vol_menos":           { "tipo": "tecla", "teclas": ["volumedown"], "repetir": 0.4 },
+    "vol_silencio":        { "tipo": "tecla", "teclas": ["volumemute"] }
+  },
+
+  "gestos": {
+    "escritorio": {
+      "Victory": "tomar_foto",
+      "Thumb_Up": "abrir_calculadora",
+      "Pointing_Up": "abrir_bloc_notas",
+      "Open_Palm": "abrir_capturas",
+      "Closed_Fist": "cancelar_foto"
+    },
+    "youtube": {
+      "Open_Palm": "yt_pausa",
+      "Pointing_Up": "yt_velocidad_mas",
+      "Thumb_Down": "yt_velocidad_menos",
+      "Victory": "yt_siguiente",
+      "Thumb_Up": "yt_adelantar_10s",
+      "Closed_Fist": "yt_retroceder_10s",
+      "ILoveYou": "yt_velocidad_normal"
+    },
+    "navegador": {
+      "Pointing_Up": "scroll_arriba",
+      "Thumb_Down": "scroll_abajo",
+      "Thumb_Up": "pestana_siguiente",
+      "Closed_Fist": "pestana_anterior",
+      "Open_Palm": "navegador_atras",
+      "Victory": "navegador_adelante"
+    }
+  },
+
+  "modos": {
+    "volumen": {
+      "duracion": 10,
+      "gestos": { "Pointing_Up": "vol_mas", "Thumb_Down": "vol_menos", "Open_Palm": "vol_silencio" }
+    },
+    "desplazar": {
+      "duracion": 15,
+      "gestos": { "Pointing_Up": "scroll_arriba", "Thumb_Down": "scroll_abajo" }
+    }
+  },
+
+  "confirmacion": { "duracion": 4 },
+
+  "voz": {
+    "global": {
+      "modo volumen": "modo:volumen",
+      "modo desplazar": "modo:desplazar",
+      "salir del modo": "modo:ninguno",
+      "abre calculadora": "abrir_calculadora",
+      "bloc de notas": "abrir_bloc_notas",
+      "toma una foto": "tomar_foto",
+      "abrir fotos": "abrir_capturas",
+      "cancela": "cancelar_foto",
+      "cerrar pestaña": "cerrar_pestana"
+    },
+    "youtube": {
+      "pausa": "yt_pausa",
+      "reproducir": "yt_pausa",
+      "siguiente video": "yt_siguiente",
+      "más rápido": "yt_velocidad_mas",
+      "más lento": "yt_velocidad_menos",
+      "velocidad normal": "yt_velocidad_normal",
+      "pantalla completa": "yt_pantalla_completa",
+      "silenciar": "yt_silenciar",
+      "adelanta": "yt_adelantar_10s",
+      "retrocede": "yt_retroceder_10s"
+    },
+    "navegador": {
+      "sube": "scroll_arriba",
+      "baja": "scroll_abajo",
+      "pestaña siguiente": "pestana_siguiente",
+      "pestaña anterior": "pestana_anterior",
+      "atrás": "navegador_atras",
+      "adelante": "navegador_adelante"
+    }
+  }
+}

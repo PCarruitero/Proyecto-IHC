@@ -1,0 +1,15 @@
+# --- Núcleo ---
+opencv-python>=4.8
+mediapipe>=0.10.14
+numpy>=1.26
+Pillow>=10.0
+
+# --- Control del sistema (teclas, scroll, volumen) ---
+pyautogui>=0.9.54
+
+# --- Fase 2: puente con la extensión de Chrome/Edge ---
+websockets>=12.0
+
+# --- Fase 3: voz local ---
+vosk>=0.3.45
+sounddevice>=0.4.6
